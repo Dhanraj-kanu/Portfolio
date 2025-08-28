@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dhanraj Kanu – Portfolio</title>
+  <meta name="description" content="Portfolio of Dhanraj Kanu – projects, skills, resume and contact." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Tailwind via CDN (Play) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui"] },
+          colors: {
+            primary: { DEFAULT: "#2563eb" },
+            surface: {
+              light: "#ffffff",
+              dark: "#0b1220"
+            }
+          },
+          boxShadow: {
+            soft: "0 10px 25px rgba(0,0,0,0.08)"
+          }
+        }
+      },
+      darkMode: 'class'
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    /* Hide the default scrollbar look on WebKit for a cleaner feel */
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
+    .glass { backdrop-filter: saturate(180%) blur(8px); background: rgba(255,255,255,0.6); }
+    .dark .glass { background: rgba(15,23,42,0.6); }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100" id="top">
+  <!-- NAVBAR -->
+  <header id="top" class="sticky top-0 z-50 border-b border-slate-200/60 dark:border-slate-700/60">
+    <nav class="glass">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="flex h-16 items-center justify-between">
+          <a href="#top" class="flex items-center gap-2 font-extrabold text-xl tracking-tight">
+            <span class="inline-block h-8 w-8 rounded-2xl bg-primary/90 text-white grid place-items-center shadow-soft">DK</span>
+            <span>Dhanraj Kanu</span>
+          </a>
+
+          <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+            <a href="#about" class="hover:text-primary">About</a>
+            <a href="#skills" class="hover:text-primary">Skills</a>
+            <a href="#projects" class="hover:text-primary">Projects</a>
+            <a href="#resume" class="hover:text-primary">Resume</a>
+            <a href="#contact" class="hover:text-primary">Contact</a>
+            <button id="themeToggle" aria-label="Toggle dark mode" class="ml-2 rounded-xl border border-slate-200 dark:border-slate-700 px-3 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800">🌙</button>
+          </div>
+
+          <!-- mobile menu button -->
+          <button id="menuBtn" class="md:hidden rounded-xl border border-slate-200 dark:border-slate-700 p-2" aria-label="Open menu">☰</button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- mobile sheet -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200 dark:border-slate-700 bg-white/90 dark:bg-slate-900/90 backdrop-blur">
+      <div class="mx-auto max-w-6xl px-4 py-4 flex flex-col gap-3 text-base">
+        <a href="#about" class="hover:text-primary" onclick="closeMenu()">About</a>
+        <a href="#skills" class="hover:text-primary" onclick="closeMenu()">Skills</a>
+        <a href="#projects" class="hover:text-primary" onclick="closeMenu()">Projects</a>
+        <a href="#resume" class="hover:text-primary" onclick="closeMenu()">Resume</a>
+        <a href="#contact" class="hover:text-primary" onclick="closeMenu()">Contact</a>
+        <button id="themeToggleMobile" class="mt-2 w-max rounded-xl border border-slate-200 dark:border-slate-700 px-3 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800">Toggle Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent dark:from-primary/10"></div>
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight tracking-tight">Hi, I'm <span class="text-primary">Dhanraj</span> 👋</h1>
+          <p class="mt-4 text-lg text-slate-600 dark:text-slate-300">Web Developer • Learner • Creator. I build clean, fast and accessible web apps.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#projects" class="inline-flex items-center gap-2 rounded-2xl bg-primary px-5 py-3 font-semibold text-white shadow-soft hover:translate-y-[-1px] transition">View Projects →</a>
+            <a href="#contact" class="inline-flex items-center gap-2 rounded-2xl border border-slate-300 dark:border-slate-600 px-5 py-3 font-semibold hover:bg-slate-100 dark:hover:bg-slate-800">Contact Me</a>
+          </div>
+          <div class="mt-6 text-sm text-slate-500 dark:text-slate-400">Open to internships & freelance.</div>
+        </div>
+        <div class="relative">
+          <div class="flex justify-center mt-6">
+  <img 
+    src="C:\Users\Admin\OneDrive\Pictures\photo\Snapchat-2017961016.jpg" 
+    alt="Profile" 
+    class="w-48 h-48 rounded-full object-cover shadow-lg"
+  />
+</div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-16 sm:py-24">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-10 items-start">
+        <div class="md:col-span-1">
+          <h2 class="text-3xl font-bold">About Me</h2>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">Short intro and background.</p>
+        </div>
+        <div class="md:col-span-2">
+          <div class="rounded-3xl border border-slate-200 dark:border-slate-700 p-6 lg:p-8 bg-white dark:bg-slate-900 shadow-soft">
+            <p class="leading-relaxed">I'm a passionate developer focused on building user-friendly web apps. I love learning new technologies and shipping small projects end-to-end—from idea to deployment.</p>
+            <ul class="mt-6 grid sm:grid-cols-2 gap-3 text-sm">
+              <li class="flex items-center gap-2"><span class="text-xl">✅</span> Strong foundation in HTML, CSS, JavaScript</li>
+              <li class="flex items-center gap-2"><span class="text-xl">✅</span> Familiar with React, Node.js, Tailwind</li>
+              <li class="flex items-center gap-2"><span class="text-xl">✅</span> Git & GitHub for version control</li>
+              <li class="flex items-center gap-2"><span class="text-xl">✅</span> Deployments on Netlify/Vercel</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="py-16 sm:py-24 bg-slate-100 dark:bg-slate-800/40">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold">Skills</h2>
+      <p class="mt-2 text-slate-600 dark:text-slate-300">Technologies I work with regularly.</p>
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="rounded-3xl border border-slate-200 dark:border-slate-700 p-6 bg-white dark:bg-slate-900">
+          <h3 class="font-semibold text-lg">Frontend</h3>
+          <div class="mt-3 flex flex-wrap gap-2 text-sm">
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">HTML5</span>
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">CSS3</span>
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">JavaScript</span>
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">React</span>
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">Tailwind</span>
+          </div>
+        </div>
+        <div class="rounded-3xl border border-slate-200 dark:border-slate-700 p-6 bg-white dark:bg-slate-900">
+          <h3 class="font-semibold text-lg">Backend</h3>
+          <div class="mt-3 flex flex-wrap gap-2 text-sm">
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">Node.js</span>
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">Express</span>
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">REST APIs</span>
+          </div>
+        </div>
+        <div class="rounded-3xl border border-slate-200 dark:border-slate-700 p-6 bg-white dark:bg-slate-900">
+          <h3 class="font-semibold text-lg">Tools</h3>
+          <div class="mt-3 flex flex-wrap gap-2 text-sm">
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">Git/GitHub</span>
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">VS Code</span>
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">Postman</span>
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800">Netlify/Vercel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-16 sm:py-24">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-4">
+        <div>
+          <h2 class="text-3xl font-bold">Projects</h2>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">Some of my recent work.</p>
+        </div>
+        <div class="text-sm text-slate-500 dark:text-slate-400">Tip: Click a card for details</div>
+      </div>
+
+      <div id="projectGrid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <!-- Project Modal -->
+      <div id="modal" class="fixed inset-0 hidden items-center justify-center p-4 bg-black/50">
+        <div class="w-full max-w-2xl rounded-3xl bg-white dark:bg-slate-900 p-6 shadow-soft border border-slate-200 dark:border-slate-700">
+          <div class="flex items-center justify-between">
+            <h3 id="modalTitle" class="text-xl font-bold"></h3>
+            <button onclick="closeModal()" class="rounded-xl border px-3 py-1.5">✕</button>
+          </div>
+          <img id="modalImg" class="mt-4 w-full rounded-2xl aspect-video object-cover border border-slate-200 dark:border-slate-700" alt="Project image" />
+          <p id="modalDesc" class="mt-4 text-slate-600 dark:text-slate-300"></p>
+          <div id="modalLinks" class="mt-5 flex flex-wrap gap-3"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume" class="py-16 sm:py-24 bg-slate-100 dark:bg-slate-800/40">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold">Resume</h2>
+      <p class="mt-2 text-slate-600 dark:text-slate-300">Download my résumé/CV as PDF.</p>
+      <div class="mt-6 flex flex-wrap items-center gap-4">
+        <a href="./Dhanraj-Kanu-Resume.pdf" download class="inline-flex items-center gap-2 rounded-2xl bg-primary px-5 py-3 font-semibold text-white shadow-soft">⬇️ Download PDF</a>
+        <a href="#contact" class="inline-flex items-center gap-2 rounded-2xl border border-slate-300 dark:border-slate-600 px-5 py-3 font-semibold hover:bg-slate-100 dark:hover:bg-slate-800">Request Updated Copy</a>
+      </div>
+      <div class="mt-8 rounded-3xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-6">
+        <h3 class="font-semibold text-lg">Highlights</h3>
+        <ul class="mt-3 list-disc pl-6 space-y-1 text-slate-700 dark:text-slate-300">
+          <li>Frontend: React, Tailwind, responsive design</li>
+          <li>Backend: Node.js, Express, REST APIs</li>
+          <li>Tools: Git, GitHub, Netlify/Vercel deployments</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-16 sm:py-24">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-10">
+        <div>
+          <h2 class="text-3xl font-bold">Get in Touch</h2>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">Have a project or opportunity? I'd love to hear from you.</p>
+          <div class="mt-6 space-y-2 text-slate-700 dark:text-slate-300">
+            <div>📧 Email: <a class="text-primary underline" href="mailto:dhanrajkanu9@gmail.com">dhanrajkanu9@gmail.com</a></div>
+             <div>📞 Phone: <a class="text-primary underline" href="tel:+9779821902130">+977 98219 02130</a></div>
+            <div>💬 WhatsApp: <a class="text-primary underline" href="https://wa.me/9779821902130" target="_blank">Chat on WhatsApp</a></div>
+            <div>💼 LinkedIn: <a class="text-primary underline" href="https://www.linkedin.com/in/dhanraj-kanu-456582305">linkedin.com/in/dhanraj</a></div>
+            <div>🐙 GitHub: <a class="text-primary underline" href="https://github.com/Dhanraj-kanu">github.com/dhanraj</a></div>
+          </div>
+        </div>
+        <div>
+          <form onsubmit="handleSubmit(event)" class="rounded-3xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-6 shadow-soft">
+            <div class="grid gap-4">
+              <div>
+                <label class="text-sm font-medium" for="name">Name</label>
+                <input id="name" required class="mt-1 w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-transparent px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary" />
+              </div>
+              <div>
+                <label class="text-sm font-medium" for="email">Email</label>
+                <input id="email" type="email" required class="mt-1 w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-transparent px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary" />
+              </div>
+              <div>
+                <label class="text-sm font-medium" for="message">Message</label>
+                <textarea id="message" rows="4" required class="mt-1 w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-transparent px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+              </div>
+              <button class="rounded-2xl bg-primary px-5 py-3 font-semibold text-white shadow-soft">Send Message</button>
+              <p id="formStatus" class="text-sm"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-200 dark:border-slate-700">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-10 text-sm flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-center">© <span id="year"></span> Dhanraj Kanu. All rights reserved.</p>
+      <div class="flex items-center gap-3">
+     <a href="#top" class="fixed bottom-5 right-5 bg-blue-600 text-white p-3 rounded-full shadow hover:bg-blue-700">↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DATA + SCRIPTS -->
+  <script>
+    // --------- Dark Mode ---------
+    const root = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    const themeToggleMobile = document.getElementById('themeToggleMobile');
+
+    function setTheme(mode){
+      if(mode === 'dark'){ root.classList.add('dark'); localStorage.setItem('theme','dark'); }
+      else { root.classList.remove('dark'); localStorage.setItem('theme','light'); }
+    }
+    function initTheme(){
+      const saved = localStorage.getItem('theme');
+      if(saved){ setTheme(saved); }
+      else if(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches){ setTheme('dark'); }
+    }
+    initTheme();
+    themeToggle?.addEventListener('click', ()=> setTheme(root.classList.contains('dark')? 'light':'dark'));
+    themeToggleMobile?.addEventListener('click', ()=> setTheme(root.classList.contains('dark')? 'light':'dark'));
+
+    // --------- Mobile menu ---------
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    function closeMenu(){ mobileMenu.classList.add('hidden'); }
+    menuBtn?.addEventListener('click', ()=> mobileMenu.classList.toggle('hidden'));
+    window.closeMenu = closeMenu;
+
+    // --------- Projects Data ---------
+    const projects = [
+      {
+        title: 'Todo Manager',
+        desc: 'A simple, elegant todo app with localStorage and keyboard shortcuts.',
+        img: 'https://images.unsplash.com/photo-1555967522-37949fc21dcb?q=80&w=1200&auto=format&fit=crop',
+        tags: ['HTML','CSS','JavaScript'],
+        links: { live: '#', code: '#' }
+      },
+      {
+        title: 'Weather Now',
+        desc: 'Minimal weather dashboard with geolocation and API integration.',
+        img: 'C:\Users\Admin\OneDrive\Pictures\Screenshots\Screenshot 2025-02-07 125455.png',
+        tags: ['React','Tailwind'],
+        links: { live: '#', code: '#' }
+      },
+      {
+        title: 'Notes Cloud',
+        desc: 'CRUD notes app with search, tags and responsive UI.',
+        img: 'https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop',
+        tags: ['Node.js','Express','MongoDB'],
+        links: { live: '#', code: '#' }
+      }
+    ];
+
+    // Render cards
+    const grid = document.getElementById('projectGrid');
+    projects.forEach((p, idx)=>{
+      const card = document.createElement('article');
+      card.className = 'group cursor-pointer rounded-3xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden shadow-soft hover:translate-y-[-2px] transition';
+      card.innerHTML = `
+        <img src="${p.img}" alt="${p.title}" class="aspect-video w-full object-cover"/>
+        <div class="p-5">
+          <h3 class="text-lg font-semibold">${p.title}</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 line-clamp-2">${p.desc}</p>
+          <div class="mt-3 flex flex-wrap gap-2 text-xs">
+            ${p.tags.map(t=>`<span class='px-2 py-1 rounded-full bg-slate-100 dark:bg-slate-800'>${t}</span>`).join('')}
+          </div>
+        </div>`;
+      card.addEventListener('click', ()=> openModal(idx));
+      grid.appendChild(card);
+    });
+
+    // --------- Modal ---------
+    const modal = document.getElementById('modal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalImg = document.getElementById('modalImg');
+    const modalLinks = document.getElementById('modalLinks');
+
+    function openModal(i){
+      const p = projects[i];
+      modalTitle.textContent = p.title;
+      modalDesc.textContent = p.desc;
+      modalImg.src = p.img;
+      modalLinks.innerHTML = '';
+      if(p.links?.live){ modalLinks.innerHTML += `<a target="_blank" href='${p.links.live}' class='rounded-xl border px-3 py-1.5'>Live Demo</a>`; }
+      if(p.links?.code){ modalLinks.innerHTML += `<a target="_blank" href='${p.links.code}' class='rounded-xl border px-3 py-1.5'>Source Code</a>`; }
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+    function closeModal(){ modal.classList.add('hidden'); modal.classList.remove('flex'); }
+    window.closeModal = closeModal;
+    modal.addEventListener('click', (e)=>{ if(e.target === modal) closeModal(); });
+
+    // --------- Contact form ---------
+    const formStatus = document.getElementById('formStatus');
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const mailto = `mailto:dhanrajkanu8848@gmail.com?subject=Portfolio%20Message%20from%20${encodeURIComponent(name)}&body=${encodeURIComponent(message + '\n\nFrom: ' + name + ' <' + email + '>')}`;
+      window.location.href = mailto;
+      formStatus.textContent = 'Opening your email app…';
+    }
+    window.handleSubmit = handleSubmit;
+
+    // --------- Footer year ---------
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</>
+</html>
